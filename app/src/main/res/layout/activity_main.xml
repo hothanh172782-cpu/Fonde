@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0E1014"
+    android:fitsSystemWindows="true">
+
+    <com.fonde.terminal.TerminalView
+        android:id="@+id/terminal_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1A1D23"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/key_esc" style="@style/ExtraKey" android:text="ESC" />
+            <Button android:id="@+id/key_ctrl" style="@style/ExtraKey" android:text="CTRL" android:alpha="0.6" />
+            <Button android:id="@+id/key_alt" style="@style/ExtraKey" android:text="ALT" android:alpha="0.6" />
+            <Button android:id="@+id/key_tab" style="@style/ExtraKey" android:text="TAB" />
+            <Button android:id="@+id/key_up" style="@style/ExtraKey" android:text="▲" />
+            <Button android:id="@+id/key_down" style="@style/ExtraKey" android:text="▼" />
+            <Button android:id="@+id/key_left" style="@style/ExtraKey" android:text="◀" />
+            <Button android:id="@+id/key_right" style="@style/ExtraKey" android:text="▶" />
+            <Button android:id="@+id/key_minus" style="@style/ExtraKey" android:text="-" />
+            <Button android:id="@+id/key_slash" style="@style/ExtraKey" android:text="/" />
+            <Button android:id="@+id/key_pipe" style="@style/ExtraKey" android:text="|" />
+            <Button android:id="@+id/key_home" style="@style/ExtraKey" android:text="HOME" />
+            <Button android:id="@+id/key_end" style="@style/ExtraKey" android:text="END" />
+            <Button android:id="@+id/key_paste" style="@style/ExtraKey" android:text="DÁN" />
+            <Button android:id="@+id/key_kbd" style="@style/ExtraKey" android:text="⌨" />
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>
